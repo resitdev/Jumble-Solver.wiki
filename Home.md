@@ -10,7 +10,7 @@ Example:
 Suppose, you have putten CTA in the textbox area. It is clear that there are six possible permutation of the jumble word. They are : CTA, CAT, TCA, TAC, ACT, ATC. But there are only two original words: CTA and ACT. Our database has these two words recorded. So, our program will represnt you CTA and ACT
 
 Solve some jumle words by yourself.
-
+`<meta name="google-site-verification" content="YukNVQaiflxGKNQW4wcQ2JjOqjhaQm7xt4n9A0lHvkU" />`
 If you can not solve it, just click on the jumble word to see answer!!!
 
 Why to use
