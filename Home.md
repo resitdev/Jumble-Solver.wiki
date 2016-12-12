@@ -1,3 +1,4 @@
+<meta name="google-site-verification" content="YukNVQaiflxGKNQW4wcQ2JjOqjhaQm7xt4n9A0lHvkU" />
 Welcome to the Jumble-Solver wiki!
 How do we help you to solve your jumbled words?
 
